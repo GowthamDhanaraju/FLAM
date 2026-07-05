@@ -139,16 +139,6 @@ Reference calculator: [https://www.desmos.com/calculator/rfj91yrxob](https://www
 
 ---
 
-## Assessment Scoring Alignment
-
-| Criterion | Max Score | How Addressed |
-|-----------|-----------|--------------|
-| L1 distance accuracy | 100 | Objective function directly minimizes total L1 to curve |
-| Explanation of process | 80 | This README + inline code comments document every step |
-| Submitted code / GitHub repo | 50 | Clean, modular Python script with clear structure |
-
----
-
 ## References
 
 - Storn, R. & Price, K. (1997). *Differential Evolution — A Simple and Efficient Heuristic for Global Optimization over Continuous Spaces.* Journal of Global Optimization.
