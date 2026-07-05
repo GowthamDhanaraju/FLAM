@@ -121,9 +121,30 @@ Results are also saved to `results.csv`.
 
 ### Desmos Verification
 
-Paste the printed LaTeX string into [https://www.desmos.com/calculator](https://www.desmos.com/calculator) to visually confirm the recovered curve aligns with the data.
+**Live graph:** [https://www.desmos.com/calculator/0rkvpe2vkq](https://www.desmos.com/calculator/0rkvpe2vkq)
 
-Reference calculator: [https://www.desmos.com/calculator/rfj91yrxob](https://www.desmos.com/calculator/rfj91yrxob)
+The equation entered in Desmos with domain `6 ≤ t ≤ 60`:
+
+```
+(t·cos(0.5236) − e^(0.03|t|)·sin(0.3t)·sin(0.5236) + 55,
+ 42 + t·sin(0.5236) + e^(0.03|t|)·sin(0.3t)·cos(0.5236))
+```
+
+### Understanding the Graph
+
+The red curve occupies the region **x ∈ [60, 110], y ∈ [45, 75]** — exactly matching the data range in `xy_data.csv`.
+
+| Visual Feature on Graph | Parameter Responsible |
+|-------------------------|----------------------|
+| Diagonal direction at ~30° upward-right | **θ = 30°** rotates the entire curve |
+| Curve starts at x ≈ 60 (shifted right) | **X = 55** is a pure horizontal offset |
+| Baseline y starts around 42 | The **constant 42** baked into the y-equation |
+| Wavy oscillating wiggles on the curve | The `e^(M·|t|)·sin(0.3t)` perturbation term |
+| Wiggles grow **larger** toward the right (higher t) | **M = +0.03 > 0** → exponential growth of amplitude |
+
+In plain terms: the curve is a **straight diagonal line at 30°** with a **sine wave layered on top**, whose amplitude grows slightly as t increases from 6 to 60 — like a stretched spring oriented diagonally.
+
+Reference calculator from assignment: [https://www.desmos.com/calculator/rfj91yrxob](https://www.desmos.com/calculator/rfj91yrxob)
 
 ---
 
