@@ -112,10 +112,12 @@ Results are also saved to `results.csv`.
 
 | Parameter | Recovered Value |
 |-----------|----------------|
-| **θ (theta)** | see `results.csv` |
-| **M** | see `results.csv` |
-| **X** | see `results.csv` |
-| Mean L1 per point | see `results.csv` |
+| **θ (theta)** | **30.0000°** (0.523598 rad) |
+| **M** | **0.030000** |
+| **X** | **55.0000** |
+| Total L1 loss | 6.0852 |
+| Mean L1 per point | **0.004057** (extremely tight fit) |
+| Max L1 per point | 0.012458 |
 
 ### Desmos Verification
 
